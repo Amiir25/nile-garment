@@ -9,7 +9,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "sw
 const manrope = Manrope({ subsets: ["latin"], variable: "--font-manrope", display: "swap" });
 
 export const metadata: Metadata = {
-  title: { default: "Abay Garment Manufacturing", template: "%s | Abay Garment Manufacturing" },
+  title: { default: "Nile Garment Manufacturing", template: "%s | Nile Garment Manufacturing" },
   description:
     "Ethiopian garment manufacturer in Addis Ababa supplying quality everyday garments to wholesale retailers.",
 };
