@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Layers, User } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { navItems, routes } from "@/lib/constants";
@@ -47,7 +46,7 @@ export function SiteHeader() {
           <Button
             asChild
             size="sm"
-            className="hidden h-10 min-[380px]:inline-flex lg:h-auto lg:px-space-lg lg:py-3"
+            className="h-10 lg:h-auto lg:px-space-lg lg:py-3"
           >
             <Link href={routes.quote}>
               <span className="lg:hidden">Quote</span>
@@ -56,9 +55,11 @@ export function SiteHeader() {
               </span>
             </Link>
           </Button>
-          <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-primary text-on-primary">
+
+          {/* User Icon */}
+          {/* <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-primary text-on-primary">
             <User className="size-[18px]" aria-hidden />
-          </span>
+          </span> */}
         </div>
       </div>
     </header>
