@@ -81,42 +81,42 @@
   --spacing-gutter-desktop: 2rem;
 
   /* Type scale */
-  --text-headline-xl: 3.5rem;
-  --text-headline-xl--line-height: 4rem;
+  --text-headline-xl: 3rem;               /* was 3.5rem */
+  --text-headline-xl--line-height: 3.5rem;
   --text-headline-xl--letter-spacing: -0.02em;
   --text-headline-xl--font-weight: 700;
 
-  --text-headline-xl-mobile: 2.25rem;
-  --text-headline-xl-mobile--line-height: 2.75rem;
+  --text-headline-xl-mobile: 2rem;        /* was 2.25rem */
+  --text-headline-xl-mobile--line-height: 2.5rem;
   --text-headline-xl-mobile--letter-spacing: -0.015em;
   --text-headline-xl-mobile--font-weight: 700;
 
-  --text-headline-lg: 2.5rem;
-  --text-headline-lg--line-height: 3rem;
+  --text-headline-lg: 2.25rem;            /* was 2.5rem */
+  --text-headline-lg--line-height: 2.75rem;
   --text-headline-lg--letter-spacing: -0.015em;
   --text-headline-lg--font-weight: 600;
 
-  --text-headline-lg-mobile: 1.75rem;
-  --text-headline-lg-mobile--line-height: 2.25rem;
+  --text-headline-lg-mobile: 1.5rem;      /* was 1.75rem */
+  --text-headline-lg-mobile--line-height: 2rem;
   --text-headline-lg-mobile--letter-spacing: -0.01em;
   --text-headline-lg-mobile--font-weight: 600;
 
-  --text-headline-md: 1.75rem;
-  --text-headline-md--line-height: 2.25rem;
+  --text-headline-md: 1.5rem;             /* was 1.75rem */
+  --text-headline-md--line-height: 2rem;
   --text-headline-md--letter-spacing: -0.01em;
   --text-headline-md--font-weight: 600;
 
-  --text-headline-sm: 1.25rem;
-  --text-headline-sm--line-height: 1.75rem;
+  --text-headline-sm: 1.125rem;           /* was 1.25rem */
+  --text-headline-sm--line-height: 1.625rem;
   --text-headline-sm--letter-spacing: 0;
   --text-headline-sm--font-weight: 600;
 
-  --text-body-lg: 1.125rem;
-  --text-body-lg--line-height: 1.75rem;
-  --text-body-lg--letter-spacing: -0.005em;
+  --text-body-lg: 1rem;                   /* was 1.125rem */
+  --text-body-lg--line-height: 1.625rem;
+  --text-body-lg--letter-spacing: 0;
   --text-body-lg--font-weight: 400;
 
-  --text-body-md: 1rem;
+  --text-body-md: 0.9375rem;              /* was 1rem */
   --text-body-md--line-height: 1.5rem;
   --text-body-md--letter-spacing: 0;
   --text-body-md--font-weight: 400;
