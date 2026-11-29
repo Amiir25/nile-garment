@@ -32,7 +32,7 @@ export function FacilityOverview() {
           </dl>
         </div>
 
-        <div className="lg:col-span-6">
+        <div className="order-first lg:order-0 lg:col-span-6">
           <ImagePlaceholder {...facilityImage} className="rounded-xl shadow-sm lg:shadow-md" />
         </div>
       </div>
