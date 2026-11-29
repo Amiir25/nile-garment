@@ -27,7 +27,7 @@ export const routes = {
   manufacturing: "/manufacturing",
   about: "/about-us",
   contact: "/contact",
-  quote: "/request-quote",
+  order: "/order-wholesale",
 } as const;
 
 export type NavItem = {

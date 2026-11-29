@@ -21,7 +21,7 @@ export function WholesaleCta() {
 
           <div className="flex w-full flex-col items-stretch gap-space-md pt-space-xs lg:w-auto lg:flex-row lg:items-center lg:justify-center lg:gap-6 lg:pt-0">
             <Button asChild variant="inverse" className="lg:px-8">
-              <Link href={routes.quote}>Request a Wholesale Quote</Link>
+              <Link href={routes.order}>Order Wholesale</Link>
             </Button>
             <Button asChild variant="linkInverse" size="link" className="justify-center py-2">
               <Link href={routes.products}>Explore Our Products</Link>

@@ -52,10 +52,10 @@ export function ProductCard({ product }: { product: Product }) {
         </dl>
 
         <Link
-          href={`${routes.quote}?product=${product.slug}`}
+          href={`${routes.order}?product=${product.slug}`}
           className="group mt-auto inline-flex items-center gap-1 self-start pt-space-xs font-body text-label-md font-semibold text-primary-container transition-colors hover:text-secondary"
         >
-          <span>Request Quote</span>
+          <span>Order Wholesale</span>
           <ArrowRight className="size-[18px] transition-transform group-hover:translate-x-1" aria-hidden />
         </Link>
       </div>

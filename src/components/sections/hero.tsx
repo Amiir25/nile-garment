@@ -34,7 +34,7 @@ export function Hero() {
               <Link href={routes.products}>Explore Our Products</Link>
             </Button>
             <Button asChild variant="outline" className="w-full lg:w-auto lg:px-8">
-              <Link href={routes.quote}>Request a Wholesale Quote</Link>
+              <Link href={routes.order}>Order Wholesale</Link>
             </Button>
           </div>
 

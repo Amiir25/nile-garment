@@ -48,11 +48,8 @@ export function SiteHeader() {
             size="sm"
             className="h-10 lg:h-auto lg:px-space-lg lg:py-3"
           >
-            <Link href={routes.quote}>
-              <span className="lg:hidden">Quote</span>
-              <span className="hidden lg:inline">
-                Request a Wholesale Quote
-              </span>
+            <Link href={routes.order}>
+              Order Wholesale
             </Link>
           </Button>
 
