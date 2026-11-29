@@ -17,7 +17,7 @@ export function Logo({ className, priority = false, asLink = true }: LogoProps) 
       width={200}
       height={48}
       priority={priority}
-      className={cn("h-9 w-auto lg:h-11", className)}
+      className={cn("h-8 w-auto lg:h-11", className)}
     />
   );
 

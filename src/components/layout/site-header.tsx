@@ -46,7 +46,7 @@ export function SiteHeader() {
           <Button
             asChild
             size="sm"
-            className="h-10 lg:h-auto lg:px-space-lg lg:py-3"
+            className="h-10 lg:h-auto lg:px-space-lg lg:py-3 text-[0.7rem] md:text-body-md"
           >
             <Link href={routes.order}>
               Order Wholesale
