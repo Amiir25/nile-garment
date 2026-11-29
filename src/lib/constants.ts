@@ -16,7 +16,7 @@ export const siteConfig = {
   headerBrand: "Zhelelan Trading",
   locationShort: "Addis Ababa, ET",
   location: "Addis Ababa, Ethiopia",
-  phone: "+251 XXX XXX XXX",
+  phone: "+251 123 456 789",
   email: "info@nilegarment.com",
   tagline: "Quality garment manufacturing and wholesale supply in Ethiopia.",
 };
