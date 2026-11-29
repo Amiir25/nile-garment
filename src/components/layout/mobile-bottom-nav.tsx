@@ -24,7 +24,7 @@ export function MobileBottomNav() {
               className={cn(
                 "flex min-h-11 min-w-14 flex-col items-center justify-center gap-1 transition-colors",
                 active
-                  ? "font-semibold text-primary-container"
+                  ? "font-semibold text-primary-container bg-surface-container"
                   : "text-on-surface-variant hover:text-on-surface"
               )}
             >
