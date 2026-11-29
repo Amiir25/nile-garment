@@ -48,9 +48,9 @@ export const values: { icon: LucideIcon; title: string; description: string }[] 
 ];
 
 export const milestones = [
-  { year: "2015", title: "Started small", description: "Began with a handful of sewing machines and one product: men's underwear." },
-  { year: "2018", title: "Added T-shirts", description: "Expanded into everyday T-shirts and moved into a larger workshop." },
-  { year: "2021", title: "Grew the team", description: "Doubled our production team and opened a dedicated cutting and inspection area." },
+  { year: "2019", title: "Started small", description: "Began with a handful of sewing machines and one product: men's underwear." },
+  { year: "2021", title: "Added T-shirts", description: "Expanded into everyday T-shirts and moved into a larger workshop." },
+  { year: "2022", title: "Grew the team", description: "Doubled our production team and opened a dedicated cutting and inspection area." },
   { year: "2024", title: "Wholesale focus", description: "Shifted to supplying retailers directly across Addis Ababa and other regions." },
 ];
 
